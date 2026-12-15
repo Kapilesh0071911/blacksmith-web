@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://crmbghrnvwv47"
+
+[deps]
+
+files=["res://ai/crack_risk_dataset.feature.translation", "res://ai/crack_risk_dataset.feature.translation", "res://ai/crack_risk_dataset.feature.translation", "res://ai/crack_risk_dataset.feature.translation", "res://ai/crack_risk_dataset.feature.translation", "res://ai/crack_risk_dataset.feature.translation", "res://ai/crack_risk_dataset.feature.translation", "res://ai/crack_risk_dataset.steel.translation", "res://ai/crack_risk_dataset.quench.translation", "res://ai/crack_risk_dataset.quench.translation", "res://ai/crack_risk_dataset.grain.translation", "res://ai/crack_risk_dataset.average.translation", "res://ai/crack_risk_dataset.normalized.translation", "res://ai/crack_risk_dataset.hardenability.translation", "res://ai/crack_risk_dataset.simulated.translation", "res://ai/crack_risk_dataset.martensite.translation", "res://ai/crack_risk_dataset.label.translation", "res://ai/crack_risk_dataset.split.translation"]
+
+source_file="res://ai/crack_risk_dataset.csv"
+dest_files=["res://ai/crack_risk_dataset.feature.translation", "res://ai/crack_risk_dataset.feature.translation", "res://ai/crack_risk_dataset.feature.translation", "res://ai/crack_risk_dataset.feature.translation", "res://ai/crack_risk_dataset.feature.translation", "res://ai/crack_risk_dataset.feature.translation", "res://ai/crack_risk_dataset.feature.translation", "res://ai/crack_risk_dataset.steel.translation", "res://ai/crack_risk_dataset.quench.translation", "res://ai/crack_risk_dataset.quench.translation", "res://ai/crack_risk_dataset.grain.translation", "res://ai/crack_risk_dataset.average.translation", "res://ai/crack_risk_dataset.normalized.translation", "res://ai/crack_risk_dataset.hardenability.translation", "res://ai/crack_risk_dataset.simulated.translation", "res://ai/crack_risk_dataset.martensite.translation", "res://ai/crack_risk_dataset.label.translation", "res://ai/crack_risk_dataset.split.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true

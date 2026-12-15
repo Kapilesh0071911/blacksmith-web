@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://clhxwsbfusdmq"
+
+[deps]
+
+files=["res://ai/coach_dataset.feature.translation", "res://ai/coach_dataset.feature.translation", "res://ai/coach_dataset.feature.translation", "res://ai/coach_dataset.feature.translation", "res://ai/coach_dataset.feature.translation", "res://ai/coach_dataset.feature.translation", "res://ai/coach_dataset.feature.translation", "res://ai/coach_dataset.station.translation", "res://ai/coach_dataset.flow.translation", "res://ai/coach_dataset.risk.translation", "res://ai/coach_dataset.coach.translation", "res://ai/coach_dataset.coach.translation", "res://ai/coach_dataset.split.translation"]
+
+source_file="res://ai/coach_dataset.csv"
+dest_files=["res://ai/coach_dataset.feature.translation", "res://ai/coach_dataset.feature.translation", "res://ai/coach_dataset.feature.translation", "res://ai/coach_dataset.feature.translation", "res://ai/coach_dataset.feature.translation", "res://ai/coach_dataset.feature.translation", "res://ai/coach_dataset.feature.translation", "res://ai/coach_dataset.station.translation", "res://ai/coach_dataset.flow.translation", "res://ai/coach_dataset.risk.translation", "res://ai/coach_dataset.coach.translation", "res://ai/coach_dataset.coach.translation", "res://ai/coach_dataset.split.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true

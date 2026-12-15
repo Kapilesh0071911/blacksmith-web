@@ -1,0 +1,41 @@
+{
+  "crack_risk_dataset.csv": {
+    "rows": 6000,
+    "splits": {
+      "train": 4199,
+      "validation": 899,
+      "test": 902
+    },
+    "targets": {
+      "0": 4079,
+      "1": 1921
+    }
+  },
+  "hardness_dataset.csv": {
+    "rows": 6000,
+    "splits": {
+      "train": 4200,
+      "test": 900,
+      "validation": 900
+    },
+    "targets": {
+      "min": 20.0,
+      "max": 68.0,
+      "mean": 40.511
+    }
+  },
+  "coach_dataset.csv": {
+    "rows": 6000,
+    "splits": {
+      "train": 4200,
+      "test": 900,
+      "validation": 900
+    },
+    "targets": {
+      "2": 1500,
+      "3": 1500,
+      "1": 1500,
+      "0": 1500
+    }
+  }
+}

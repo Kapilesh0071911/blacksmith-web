@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://bgl2aivx4opgf"]
+
+[ext_resource type="Script" uid="uid://dv33el1ybpjfs" path="res://scenes/Forge3D.gd" id="1"]
+
+[node name="Forge3D" type="Node3D" unique_id=875210956]
+script = ExtResource("1")

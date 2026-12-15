@@ -1,0 +1,92 @@
+{
+  "dataset_type": "synthetic starter datasets",
+  "seed": 20261215,
+  "rows_per_dataset": 6000,
+  "split": {
+    "train": "70%",
+    "validation": "15%",
+    "test": "15%"
+  },
+  "feature_order": [
+    "feature_0_surface_temp_norm",
+    "feature_1_temp_gradient_norm",
+    "feature_2_carbon_norm",
+    "feature_3_average_thickness_norm",
+    "feature_4_thickness_variation_norm",
+    "feature_5_asymmetry_norm",
+    "feature_6_cold_hit_ratio",
+    "feature_7_side_bias_norm"
+  ],
+  "warning": "These are generated examples, not real gameplay observations. Validate all labels against collected in-game outcomes before production use.",
+  "datasets": {
+    "crack_risk_dataset.csv": {
+      "target": "label_cracked",
+      "task": "binary classification",
+      "feature_columns": [
+        "feature_0_surface_temp_norm",
+        "feature_1_temp_gradient_norm",
+        "feature_2_carbon_norm",
+        "feature_3_average_thickness_norm",
+        "feature_4_thickness_variation_norm",
+        "feature_5_asymmetry_norm",
+        "feature_6_cold_hit_ratio",
+        "feature_7_side_bias_norm"
+      ],
+      "context_columns": [
+        "steel_key",
+        "quench_medium",
+        "quench_temp_c",
+        "grain_size_um",
+        "average_compact",
+        "normalized_count",
+        "hardenability"
+      ],
+      "label_source": "Synthetic application of the current BilletSim3D quench-risk and crack threshold rules."
+    },
+    "hardness_dataset.csv": {
+      "target": "label_final_hrc",
+      "task": "regression",
+      "feature_columns": [
+        "feature_0_surface_temp_norm",
+        "feature_1_temp_gradient_norm",
+        "feature_2_carbon_norm",
+        "feature_3_average_thickness_norm",
+        "feature_4_thickness_variation_norm",
+        "feature_5_asymmetry_norm",
+        "feature_6_cold_hit_ratio",
+        "feature_7_side_bias_norm",
+        "steel_key",
+        "carbon_fraction",
+        "hardenability",
+        "quench_medium",
+        "quench_temp_c",
+        "temper_temp_c"
+      ],
+      "secondary_target": "label_hrc_after_quench",
+      "label_source": "Synthetic application of the current BilletSim3D quench-hardness and temper-drop formulas."
+    },
+    "coach_dataset.csv": {
+      "target": "coach_code",
+      "task": "4-class classification",
+      "feature_columns": [
+        "feature_0_surface_temp_norm",
+        "feature_1_temp_gradient_norm",
+        "feature_2_carbon_norm",
+        "feature_3_average_thickness_norm",
+        "feature_4_thickness_variation_norm",
+        "feature_5_asymmetry_norm",
+        "feature_6_cold_hit_ratio",
+        "feature_7_side_bias_norm",
+        "station",
+        "flow_combo"
+      ],
+      "labels": {
+        "0": "thermal_stress_return_to_hearth",
+        "1": "shape_and_heat_look_good",
+        "2": "improve_rhythm_timing",
+        "3": "change_hammer_mode"
+      },
+      "label_source": "Synthetic application of the existing IntelSmithDirector fallback coach-code rules."
+    }
+  }
+}

@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://b8ekgvjr0dxct"
+
+[deps]
+
+files=["res://ai/hardness_dataset.feature.translation", "res://ai/hardness_dataset.feature.translation", "res://ai/hardness_dataset.feature.translation", "res://ai/hardness_dataset.feature.translation", "res://ai/hardness_dataset.feature.translation", "res://ai/hardness_dataset.feature.translation", "res://ai/hardness_dataset.feature.translation", "res://ai/hardness_dataset.steel.translation", "res://ai/hardness_dataset.carbon.translation", "res://ai/hardness_dataset.hardenability.translation", "res://ai/hardness_dataset.quench.translation", "res://ai/hardness_dataset.quench.translation", "res://ai/hardness_dataset.critical.translation", "res://ai/hardness_dataset.martensite.translation", "res://ai/hardness_dataset.temper.translation", "res://ai/hardness_dataset.label.translation", "res://ai/hardness_dataset.label.translation", "res://ai/hardness_dataset.split.translation"]
+
+source_file="res://ai/hardness_dataset.csv"
+dest_files=["res://ai/hardness_dataset.feature.translation", "res://ai/hardness_dataset.feature.translation", "res://ai/hardness_dataset.feature.translation", "res://ai/hardness_dataset.feature.translation", "res://ai/hardness_dataset.feature.translation", "res://ai/hardness_dataset.feature.translation", "res://ai/hardness_dataset.feature.translation", "res://ai/hardness_dataset.steel.translation", "res://ai/hardness_dataset.carbon.translation", "res://ai/hardness_dataset.hardenability.translation", "res://ai/hardness_dataset.quench.translation", "res://ai/hardness_dataset.quench.translation", "res://ai/hardness_dataset.critical.translation", "res://ai/hardness_dataset.martensite.translation", "res://ai/hardness_dataset.temper.translation", "res://ai/hardness_dataset.label.translation", "res://ai/hardness_dataset.label.translation", "res://ai/hardness_dataset.split.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true
